@@ -1,15 +1,29 @@
-# 同中心时间验证
+# Same-centre temporal validation
 
-在仓库根目录运行以下命令。脚本使用本仓库的开发集最终模型、模型类和 TabPFN 预训练权重。运行前先安装根目录说明所列的 Python 环境。
+Set up the Python environment described in the repository's main README, then run the following command from the repository root. The script uses the final models fitted to the development data, their model classes, and the pretrained TabPFN weights downloaded during setup.
 
 ```bash
 python external/reproduce.py
 ```
 
-可加 `--task concentration` 或 `--task prolactin` 单独运行。输出保存至 `external/generated/`，可通过 `--output` 指定目录。复算脚本检验模型文件的 SHA-256，对照每条预测及各项统计量，出现超出容差的差异会终止。
+Use `--task concentration` or `--task prolactin` to run a single task. By default, the script writes results to `external/generated/`. Use `--output` to choose another directory. The script verifies the SHA-256 checksum of each model file, compares every prediction and summary statistic with its reference value, and stops if a difference exceeds the numerical tolerance.
 
-- **血药浓度**采用 44 次检测、40 名患者的时间测试样本。4 个开发集 MICE–Lasso 模型使用 15、20、25、30 个特征，论文报告 Top25。代码计算原始 ng/mL 和 ln(1+C) 两种尺度。以全队列为基础，Top25 的 ln 尺度 R² 为 0.5066，患者整组 bootstrap 的 SD 为 0.1225。
-- **泌乳素**采用有实测结局的 32 次检测、29 名患者。开发集 MICE–TabPFN 模型使用年龄、性别、白蛋白、利培酮、阿立哌唑。每一类的预测概率通过原先模型计算，预测类别为两类概率较高者。患者加权准确率为 0.7816，SD 为 0.0744。
-- **汇总口径**为完整时间测试队列上的患者加权点估计 ± 5,000 次有效患者整组 bootstrap 的样本标准差（ddof=1）。每名患者在原队列的总权重为 1，抽到同一患者多次会按次数累计其整组权重。各 K 使用同一组抽样。浓度和泌乳素的随机种子依次为 20261031 和 20261032。分类两类均有有效权重的抽样才纳入。
-- **数据与参照**。两个 `data/*_features.csv` 为模型输入，`data/*_records.csv` 保存相同行序的结局、患者分组、权重以及对应工作表行号。`record_id` 和 `patient_id` 是原分析的研究行键和分组键。`reference/` 保存冻结的逐条预测、论文采用的 44 组指标及标准差、变量参数和覆盖附加指标的完整参照值。
-- **拟合与评价**。特征处理、参数和权重来源于开发集。预测时对外部特征执行变换。旧版 TabPFN 加载预训练网络后使用已保存的开发集上下文进行推断。分类 precision 和 F1 按类别支持度加权，recall 采用两类召回率的算术均值。
+## Sertraline concentration
+
+The temporal test set comprised 44 measurements from 40 patients. Four MICE–Lasso models fitted to the development data used the top 15, 20, 25, or 30 features. The manuscript reports the 25-feature model. The script evaluates predictions on both the original concentration scale (ng/mL) and the ln(1+C) scale. For the 25-feature model, the patient-weighted R² on the ln(1+C) scale was 0.5066 in the full test cohort. The patient-level bootstrap SD was 0.1225.
+
+## Prolactin elevation
+
+Measured outcomes were available for 32 observations from 29 patients. The MICE–TabPFN model used five predictors from the development set (age, sex, albumin, risperidone use, and aripiprazole use). The fitted model computes a probability for each class and assigns the class with the higher probability. Patient-weighted accuracy was 0.7816, with a bootstrap SD of 0.0744.
+
+## Patient weighting and uncertainty
+
+Each result is a patient-weighted point estimate from the full temporal test cohort, reported alongside the sample SD across 5,000 valid patient-level bootstrap replicates (`ddof=1`). Each patient has a total weight of 1 in the original cohort. Each time a patient is resampled, all of that patient's observations contribute with their original weights. All four concentration models use the same bootstrap draws. The random seed was 20261031 for concentration and 20261032 for prolactin. A classification replicate was retained only if both observed classes had positive total weight.
+
+## Data and reference results
+
+The two `data/*_features.csv` files contain the model inputs. Each corresponding `data/*_records.csv` file lists the outcomes, patient groups, weights, and source worksheet row numbers in the same row order. The original analyses used `record_id` as the study record key and `patient_id` to group repeated observations. The `reference/` directory contains the frozen record-level predictions, the 44 reported metric estimates and their SDs, the selected features and model parameters, and reference values for additional metrics.
+
+## Fitting and evaluation
+
+The development analyses determined the preprocessing transformations, model parameters, and model weights. At prediction time, the fitted transformations are applied to the external features. The legacy TabPFN implementation loads its pretrained network and uses its saved development-set context for inference. Precision and F1 are averaged with weights proportional to class support. Macro-averaged recall is the arithmetic mean of the two class-specific recalls.

@@ -1,19 +1,19 @@
-# 血药浓度模型复现
+# Reproducing the sertraline concentration models
 
-开发队列包含 324 名患者的 455 次检测。全特征模型有 49 个预测变量，P 特征模型有 20 个。四个目录 all_KNN、all_MICE、p_KNN、p_MICE 分别包含对应的训练脚本、候选参数、划分、建模输入和参考结果。topk 目录包含在全特征数据上按折筛选变量的 Lasso 模型与结果。记录和患者研究编号分别用于核对记录和患者分组，两个编号均排除在预测变量之外。
+The development cohort comprised 455 measurements from 324 patients. The full feature set contains 49 predictors, and the P feature set contains 20. The `all_KNN`, `all_MICE`, `p_KNN`, and `p_MICE` directories contain the training scripts, candidate hyperparameters, cross-validation splits, model inputs, and reference results for each analysis. The `topk` directory contains the Lasso models and results for feature selection within each fold, starting from the full feature set. The scripts use study record identifiers to match measurements and study patient identifiers to group records for validation. Both identifiers are excluded from the predictors.
 
-## 环境
+## Environment
 
-在 Python 3.12 环境中，从本目录执行以下命令。macOS 的 LightGBM 和 XGBoost 需要可用的 OpenMP 运行库。单独重画论文版 PDF 需要安装 Times New Roman，也可在环境变量 `TIMES_NEW_ROMAN_TTF` 中指定该字体文件。
+Run the following commands from this directory in a Python 3.12 environment. On macOS, LightGBM and XGBoost require an OpenMP runtime. To regenerate the manuscript figures as PDFs, install Times New Roman or set the `TIMES_NEW_ROMAN_TTF` environment variable to the path of the font file.
 
 ```sh
 python -m pip install -r requirements.txt
 python verify_inputs.py
 ```
 
-## 快速复核
+## Verify the reported results
 
-以下命令在本机重新拟合所选参数下的所有外层模型和最终模型，对照归档的单次预测，再按患者权重重算论文指标。每个方案计算三次完整外层五折预测的均值与总体标准差。患者的每条记录权重为该患者在相应数据分区内记录数的倒数。MICE 使用确定性链式插补。P 方案使用研究已经给定的变量列。
+The commands below refit all outer-fold and final models using their previously selected hyperparameters, compare individual predictions with the archived values, and recalculate the patient-weighted metrics. For each analysis, the scripts pool the predictions from all five outer folds within each repeat, calculate each metric, and report its mean and population standard deviation across the three repeats. Within each partition, each record receives a weight equal to the reciprocal of that patient's number of records in the partition. MICE uses deterministic chained-equations imputation. The P analyses use the predictor columns supplied in the study's P dataset.
 
 ```sh
 for arm in all_KNN all_MICE p_KNN p_MICE topk; do
@@ -21,11 +21,11 @@ for arm in all_KNN all_MICE p_KNN p_MICE topk; do
 done
 ```
 
-发布核验中，这五组共重新拟合 800 个模型，核对 68,250 条折外预测，并比对 50 个最终模型在全开发队列的预测。各组最大原始尺度差异小于 0.000000000001 ng/mL。所有论文汇总单元格均与归档表格一致。Top K 的 160 次变量和参数选择也由完整候选搜索重新验证。
+During release verification, we refitted 800 models across the five analyses, checked 68,250 out-of-fold predictions, and compared predictions from 50 final models across the entire development cohort. The maximum absolute difference on the original concentration scale was below 0.000000000001 ng/mL in every analysis. All entries in the manuscript summary tables matched the archived results. Repeating the complete candidate search also reproduced the selected features and hyperparameters in all 160 top-K fits.
 
-## 从头调参和训练
+## Tune and train the models from scratch
 
-原工作流重复三次患者分组外层五折，每个外层训练集内按患者五折选择配置。每个模型族各自搜索候选参数。全队列另用患者五折选择最终模型参数。全特征与 P 特征目录的十种模型分别为线性回归、Ridge、Lasso、KNN、SVR、XGBoost、LightGBM、随机森林、梯度提升及直方图梯度提升。
+The original workflow used three repeats of patient-grouped five-fold outer cross-validation. Within each outer training set, patient-grouped five-fold cross-validation selected the configuration for each model family independently. A separate patient-grouped five-fold search on the full development cohort selected hyperparameters for the final models. The full-feature and P-feature analyses each evaluated linear regression, ridge regression, Lasso, k-nearest neighbors, support vector regression, XGBoost, LightGBM, random forest, gradient boosting, and histogram-based gradient boosting.
 
 ```sh
 for arm in all_KNN all_MICE p_KNN p_MICE; do
@@ -37,11 +37,11 @@ python topk/train_topk.py train --workers 4
 python summarize.py topk --source training
 ```
 
-每个目录的 `reference` 保存发表分析所用的参考预测和结果。普通模型与 Top K 拟合后的最终模型位于相应的 `reference/models` 目录。重新调参后，模型写入该方案的 `models`，论文口径汇总写入 `results/paper_metrics.csv`。四组十种模型汇总见 `reference/method_summary.csv`，各固定 K 的结果见 `topk/reference/method_summary.csv`。原始浓度单位为 ng/mL，模型训练使用 ln(1+C)。原始尺度报告 IR30，ln 尺度报告一致性指数 d。
+Each analysis stores its reference predictions and results in `reference` and its archived final models in `reference/models`. Rerunning the hyperparameter search writes newly fitted models to the corresponding `models` directory and the manuscript metrics to `results/paper_metrics.csv`. The summary for the ten models across all four feature-set and imputation combinations is in `reference/method_summary.csv`. Results for each fixed K are in `topk/reference/method_summary.csv`. The original concentration unit is ng/mL. The models were trained on ln(1+C). The manuscript reports IR30 on the original scale and the index of agreement d on the log scale.
 
 ## SHAP
 
-四组解释均来自各自已保存的最终 Lasso 模型。每组展示患者加权绝对 SHAP 均值最高的 9 个变量。Others 在每条记录内对其余变量的有符号贡献求和。下面的命令分别生成单独的 PDF，原论文图件保存在各组的 `reference/figures`。
+Each of the four SHAP analyses explains its corresponding saved final Lasso model. The plots display the nine predictors with the largest patient-weighted mean absolute SHAP values. For each record, “Others” is the sum of the signed SHAP contributions from the remaining predictors. The commands below generate a separate PDF for each plot. The manuscript figures are archived in `reference/figures` for each analysis.
 
 ```sh
 for k in 15 20 25 30; do
@@ -49,4 +49,3 @@ for k in 15 20 25 30; do
   python "shap/Top$k/export_pdf_figures.py" || exit 1
 done
 ```
-

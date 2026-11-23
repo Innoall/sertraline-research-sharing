@@ -1,15 +1,17 @@
-# Table 1 与 Figure 4 的可核查数据
+# Data for Table 1 and Figure 4
 
-`table1_weight_records.csv` 保存了归档开发队列工作表中与 Table 1、体重相关的数值字段。455 次检测通过 `record_id` 与建模数据对应。表中保存的是当时描述性分析所用工作表的数值，部分派生字段可能与此后纠正的建模版本有差异。两个预测任务均使用各自治理后的建模数据。
+`table1_weight_records.csv` contains the numeric variables used for Table 1 and the weight analysis in the archived development cohort. Use `record_id` to link its 455 observations to the modeling data. This table preserves the values used in the descriptive analysis. Some derived fields may differ from those in the subsequently corrected datasets used for the two prediction tasks.
 
-在仓库根目录运行 `python exploratory/check.py`。输出目录 `exploratory/generated/` 中包括连续变量四分位数、分类变量计数、不同分母的增重事件数和 Figure 4 九项比较。四分位数采用线性插值，百分比以全队列检测次数为分母。
+Run `python exploratory/check.py` from the repository root. The script writes quartiles for continuous variables, counts for categorical variables, weight-gain event counts for different denominators, and the nine comparisons in Figure 4 to `exploratory/generated/`. It uses linear interpolation for quartiles and the total number of observations in the cohort as the denominator for percentages.
 
-## 体重结局
+## Weight-change outcome
 
-归档表的 `weight_change_pct` 是已经计算好的体重变化百分数。变量 `weight_change_class` 使用 1 表示减轻、2 表示稳定、3 表示增重。以变化 ≥5% 判定增重，与既有标签在 455 次检测上逐一一致。4 次标为减轻，426 次标为稳定，25 次标为增重。
+The archived field `weight_change_pct` contains the precalculated percentage change in body weight. In `weight_change_class`, 1 indicates weight loss, 2 stable weight, and 3 weight gain. Defining weight gain as an increase of at least 5% reproduces the gain classification for all 455 observations. The archived labels identify 4 observations with weight loss, 426 with stable weight, and 25 with weight gain.
 
-## 组间比较
+## Between-group comparisons
 
-图中标注使用 Stable 和 Gain。程序分别使用稳定组和全部未增重记录作对照，运行双侧 Mann–Whitney U 检验，按变量排除缺失记录。输出列 `figure4_printed_p` 来自图中的标注。两种对照下，随访天数复算均为 p < 0.001（图中标为 p = 0.001），ALT 均约为 p = 0.0012（图中标为 p = 0.003）。尿酸使用全部未增重记录作对照时为 p = 0.0382，使用稳定组时为 p = 0.0366。
+Figure 4 labels the groups “Stable” and “Gain.” The script compares the weight-gain group with two reference groups in separate two-sided Mann–Whitney U tests. One comparison uses only observations with stable weight. The other includes all observations without weight gain. For each variable, the script excludes observations with missing values. The output column `figure4_printed_p` records the P value printed in the figure.
 
-最终稿说明单因素分析在 SPSS 25 中完成。现存项目缺少相应的 SPSS 语法和分析输出；这些 Python 结果仅支持核查上述数据与分组，原始显著性检验的每一步仍待核实。
+With either reference group, the recalculated P value is below 0.001 for follow-up duration and approximately 0.0012 for alanine aminotransferase (ALT). The figure labels these comparisons as P = 0.001 and P = 0.003, respectively. For uric acid, P = 0.0382 when the reference group includes all observations without weight gain and P = 0.0366 when it includes only stable weight.
+
+The manuscript reports that the univariate analyses used SPSS 25. The archive lacks the corresponding SPSS syntax and output. The Python calculations allow readers to check the data and group definitions, but the exact steps used for the original significance tests remain unverified.
