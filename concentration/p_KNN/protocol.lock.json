@@ -1,0 +1,15 @@
+{
+  "input_hashes": {
+    "inputs/features.csv": "2116996529e058e577d75fce3ada3889d88028d40522b1561c89f2c0141e6c48",
+    "inputs/records.csv": "2877a832f323af315669e0926941085faf91f8aed54b53bca47a6adf19317b8b"
+  },
+  "code_hashes": {
+    "components.py": "561a61ffef18b2afe99b83d220b6d747315ed66586eda3a428bfeccc06c4fdd2",
+    "definitions.py": "a9cc2fb7257c7cb48e28207709b8b7930c68564f532cc8667e4f7ef2d44fd1e8",
+    "train_compare.py": "cd4fa0eba3e69a655a509d60b2c8719f3001e033f119307b669532986278891e",
+    "verify_publish.py": "e6f38ac1b9826ee50c55dee214eb98a20776306b7ff4c09c1603aafbaacdbf52"
+  },
+  "candidate_hash": "a6f4f572098407d3b1a0601518e27011277e39a3a8bfeb3741da823457233776",
+  "fold_hash": "6a94f411c09d23dc7db67b3319eab37cbe47daf505325f25ab25d62110ccaf10",
+  "planned_new_inner_fits": 80160
+}

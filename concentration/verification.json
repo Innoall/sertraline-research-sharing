@@ -1,0 +1,84 @@
+{
+  "patients": 324,
+  "records": 455,
+  "environment": "Python 3.12.14, macOS arm64. Package versions are in requirements.txt.",
+  "clinical_export_to_model_matrix": "Passed for all four arms and Top K; missingness masks, feature order, outcomes, patient keys and weights matched.",
+  "refits": [
+    {
+      "arm": "all_KNN",
+      "fits": 160,
+      "max_log_difference": 8.881784197001252e-16,
+      "max_raw_difference": 5.684341886080802e-14,
+      "out_of_fold_predictions": 13650,
+      "patients": 324,
+      "records": 455
+    },
+    {
+      "arm": "all_MICE",
+      "fits": 160,
+      "max_log_difference": 8.881784197001252e-16,
+      "max_raw_difference": 2.842170943040401e-14,
+      "out_of_fold_predictions": 13650,
+      "patients": 324,
+      "records": 455
+    },
+    {
+      "arm": "p_KNN",
+      "fits": 160,
+      "max_log_difference": 8.881784197001252e-16,
+      "max_raw_difference": 5.684341886080802e-14,
+      "out_of_fold_predictions": 13650,
+      "patients": 324,
+      "records": 455
+    },
+    {
+      "arm": "p_MICE",
+      "fits": 160,
+      "max_log_difference": 8.881784197001252e-16,
+      "max_raw_difference": 5.684341886080802e-14,
+      "out_of_fold_predictions": 13650,
+      "patients": 324,
+      "records": 455
+    },
+    {
+      "arm": "topk",
+      "fits": 160,
+      "max_log_difference": 8.881784197001252e-16,
+      "max_raw_difference": 2.842170943040401e-14,
+      "out_of_fold_predictions": 13650,
+      "patients": 324,
+      "records": 455
+    }
+  ],
+  "topk_candidate_searches": 160,
+  "topk_candidate_validation_MSEs_compared": 17600,
+  "topk_max_candidate_validation_MSE_difference": 0.0,
+  "topk_final_selections_and_rankings": "All reproduced",
+  "paper_tables": "All 50 rows and 10 display metrics per row matched the original tables.",
+  "shap": [
+    {
+      "k": 15,
+      "regenerated_PDFs": 13,
+      "source_result_CSVs_reproduced_byte_for_byte": 10,
+      "max_SHAP_additivity_abs_difference": 8.881784197001252e-16
+    },
+    {
+      "k": 20,
+      "regenerated_PDFs": 13,
+      "source_result_CSVs_reproduced_byte_for_byte": 10,
+      "max_SHAP_additivity_abs_difference": 8.881784197001252e-16
+    },
+    {
+      "k": 25,
+      "regenerated_PDFs": 13,
+      "source_result_CSVs_reproduced_byte_for_byte": 10,
+      "max_SHAP_additivity_abs_difference": 8.881784197001252e-16
+    },
+    {
+      "k": 30,
+      "regenerated_PDFs": 13,
+      "source_result_CSVs_reproduced_byte_for_byte": 10,
+      "max_SHAP_additivity_abs_difference": 8.881784197001252e-16
+    }
+  ]
+}

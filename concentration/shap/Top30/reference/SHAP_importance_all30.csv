@@ -1,0 +1,31 @@
+﻿rank,feature,English,mean_abs_SHAP_patient_weighted,displayed_individually
+1,日剂量,Daily dose,0.37785372956347457,True
+2,身高,Height,0.1274446680526475,True
+3,AST(天),AST,0.1136193890166848,True
+4,直接胆红素,Direct bilirubin,0.08624147405981432,True
+5,肌酐,Creatinine,0.08333870572822243,True
+6,HDL,HDL,0.06392471760558928,True
+7,AST/ALT,AST/ALT,0.061870374510937284,True
+8,血糖,Blood glucose,0.043641433405307704,True
+9,年龄,Age,0.03551120111205501,True
+10,LDL,LDL,0.03282188738573317,False
+11,尿素,Urea,0.027594555158421602,False
+12,尿酸,Uric acid,0.01845203164836863,False
+13,丙戊酸,Valproate,0.015283448543175418,False
+14,性别,Sex,0.013671468536653283,False
+15,球蛋白,Globulin,0.005752141983066747,False
+16,给药频次,Dosing frequency,0.0013843971036831492,False
+17,总蛋白,Total protein,0.0,False
+18,总胆固醇,Total cholesterol,0.0,False
+19,吸烟（0=不吸烟，1=吸烟）,Smoking,0.0,False
+20,喹硫平,Quetiapine,0.0,False
+21,利培酮,Risperidone,0.0,False
+22,普萘洛尔,Propranolol,0.0,False
+23,阿托伐他汀钙,Atorvastatin,0.0,False
+24,阿普唑仑,Alprazolam,0.0,False
+25,氯氮平,Clozapine,0.0,False
+26,苯海索,Trihexyphenidyl,0.0,False
+27,谷维素,Oryzanol,0.0,False
+28,阿立哌唑,Aripiprazole,0.0,False
+29,加巴喷丁,Gabapentin,0.0,False
+30,鲁拉西酮,Lurasidone,0.0,False

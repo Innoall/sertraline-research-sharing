@@ -1,0 +1,5 @@
+-r concentration/requirements.txt
+catboost==1.2.8
+torch==2.5.1
+tabpfn==0.1.11
+statsmodels==0.14.5

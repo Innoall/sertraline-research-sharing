@@ -1,0 +1,16 @@
+﻿rank,feature,English,mean_abs_SHAP_patient_weighted,displayed_individually
+1,日剂量,Daily dose,0.37762623443581966,True
+2,身高,Height,0.12846722415611447,True
+3,AST(天),AST,0.11367033380837763,True
+4,直接胆红素,Direct bilirubin,0.09016601639480927,True
+5,肌酐,Creatinine,0.07527402618050757,True
+6,AST/ALT,AST/ALT,0.06535780459175485,True
+7,HDL,HDL,0.06293010637934131,True
+8,血糖,Blood glucose,0.044269016402880015,True
+9,年龄,Age,0.03730853584877072,True
+10,LDL,LDL,0.032014500698343135,False
+11,尿素,Urea,0.02690450874531215,False
+12,尿酸,Uric acid,0.017690918954341703,False
+13,给药频次,Dosing frequency,0.0013479230047138916,False
+14,加巴喷丁,Gabapentin,0.0,False
+15,鲁拉西酮,Lurasidone,0.0,False

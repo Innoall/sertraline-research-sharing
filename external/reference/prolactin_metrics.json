@@ -1,0 +1,19 @@
+{
+  "model": "TabPFN",
+  "point": {
+    "Accuracy": 0.7816091954022988,
+    "Precision_weighted": 0.758608741367362,
+    "Recall_macro": 0.6302238805970148,
+    "F1_weighted": 0.7638675826496808
+  },
+  "params": {
+    "N_ensemble_configurations": 32,
+    "batch_size_inference": 16
+  },
+  "SD": {
+    "Accuracy": 0.0743672162253845,
+    "Precision_weighted": 0.09003466691090108,
+    "Recall_macro": 0.0967617438714119,
+    "F1_weighted": 0.08419974834625599
+  }
+}

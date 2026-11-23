@@ -1,0 +1,272 @@
+[
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "CatBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        7.5,
+        60.96666666666667
+      ],
+      [
+        11.0,
+        192.53333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "KNN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        4.333333333333333,
+        64.13333333333333
+      ],
+      [
+        11.333333333333332,
+        192.19999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "Logistic Regression",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        6.333333333333333,
+        62.13333333333333
+      ],
+      [
+        8.833333333333332,
+        194.6999999999999
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "SVM",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        6.0,
+        62.46666666666666
+      ],
+      [
+        3.0,
+        200.53333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "TabPFN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        8.833333333333334,
+        59.63333333333333
+      ],
+      [
+        11.333333333333332,
+        192.1999999999999
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 1,
+    "model": "XGBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        4.0,
+        64.46666666666667
+      ],
+      [
+        17.333333333333332,
+        186.1999999999999
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "CatBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        9.875,
+        58.59166666666667
+      ],
+      [
+        11.25,
+        192.28333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "KNN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        3.333333333333333,
+        65.13333333333333
+      ],
+      [
+        7.783333333333333,
+        195.74999999999986
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "Logistic Regression",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        4.5,
+        63.96666666666666
+      ],
+      [
+        6.0,
+        197.53333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "SVM",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        7.0,
+        61.46666666666667
+      ],
+      [
+        6.333333333333333,
+        197.19999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "TabPFN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        6.333333333333333,
+        62.13333333333333
+      ],
+      [
+        7.583333333333333,
+        195.94999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 2,
+    "model": "XGBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        10.0,
+        58.46666666666667
+      ],
+      [
+        14.083333333333334,
+        189.44999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "CatBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        7.916666666666666,
+        60.55
+      ],
+      [
+        4.833333333333333,
+        198.69999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "KNN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        5.083333333333333,
+        63.383333333333326
+      ],
+      [
+        6.0,
+        197.53333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "Logistic Regression",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        5.875,
+        62.59166666666666
+      ],
+      [
+        5.5,
+        198.03333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "SVM",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        5.291666666666666,
+        63.175
+      ],
+      [
+        3.833333333333333,
+        199.69999999999987
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "TabPFN",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        5.0,
+        63.46666666666666
+      ],
+      [
+        5.5,
+        198.03333333333322
+      ]
+    ]
+  },
+  {
+    "scheme": "patient",
+    "repeat": 3,
+    "model": "XGBoost",
+    "matrix_0_not_elevated_1_elevated": [
+      [
+        0.125,
+        68.34166666666667
+      ],
+      [
+        3.5,
+        200.03333333333322
+      ]
+    ]
+  }
+]

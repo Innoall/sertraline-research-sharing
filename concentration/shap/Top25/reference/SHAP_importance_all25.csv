@@ -1,0 +1,26 @@
+﻿rank,feature,English,mean_abs_SHAP_patient_weighted,displayed_individually
+1,日剂量,Daily dose,0.374343630955105,True
+2,身高,Height,0.12505782362011986,True
+3,AST(天),AST,0.10891591990850522,True
+4,直接胆红素,Direct bilirubin,0.08511179739713085,True
+5,肌酐,Creatinine,0.0709766074432136,True
+6,HDL,HDL,0.06035843288562492,True
+7,AST/ALT,AST/ALT,0.05746304197953602,True
+8,血糖,Blood glucose,0.040492838567110966,True
+9,年龄,Age,0.03293531522399407,True
+10,LDL,LDL,0.03157334613690061,False
+11,尿素,Urea,0.02296857619213219,False
+12,尿酸,Uric acid,0.011712191786099594,False
+13,丙戊酸,Valproate,0.005288788592535283,False
+14,球蛋白,Globulin,0.0047523976529291,False
+15,总蛋白,Total protein,0.0,False
+16,总胆固醇,Total cholesterol,0.0,False
+17,给药频次,Dosing frequency,0.0,False
+18,吸烟（0=不吸烟，1=吸烟）,Smoking,0.0,False
+19,普萘洛尔,Propranolol,0.0,False
+20,阿托伐他汀钙,Atorvastatin,0.0,False
+21,阿普唑仑,Alprazolam,0.0,False
+22,苯海索,Trihexyphenidyl,0.0,False
+23,阿立哌唑,Aripiprazole,0.0,False
+24,加巴喷丁,Gabapentin,0.0,False
+25,鲁拉西酮,Lurasidone,0.0,False

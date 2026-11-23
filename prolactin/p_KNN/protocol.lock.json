@@ -1,0 +1,87 @@
+{
+  "records": 368,
+  "patients": 272,
+  "positive": 274,
+  "negative": 94,
+  "endpoint": "Supplied labels1=not elevated,2=elevated mapped to0/1;never imputed;equal in both workbooks and previous verified labels.",
+  "candidate_features": [
+    "年龄",
+    "性别",
+    "白蛋白",
+    "利培酮",
+    "阿立哌唑"
+  ],
+  "categorical": [
+    "性别",
+    "利培酮",
+    "阿立哌唑"
+  ],
+  "continuous": [
+    "年龄",
+    "白蛋白"
+  ],
+  "feature_sets": [
+    "fixed5"
+  ],
+  "selection": "Fixed variables from user-supplied file; no new p-value screening",
+  "selection_limit": "Fixed supplied5 predictors selected on this cohort previously;that earlier p screening remains outside these validation loops.",
+  "preprocessing": "Fold-local continuous imputation, then log1p and StandardScaler. Categorical mode then full one-hot. Preprocessing unweighted, as previously.",
+  "knn_note": "For missing albumin, distances use observed age. KNN uses training column mean internally only if no valid donor distances are available.",
+  "families": [
+    "Logistic Regression",
+    "SVM",
+    "TabPFN",
+    "XGBoost",
+    "CatBoost",
+    "KNN"
+  ],
+  "arms": {
+    "patient": "按患者划分／患者等权"
+  },
+  "weighting": "Training and scoring patient1/n; LegacyTabPFN training unweighted by prior user agreement;all evaluation patient-weighted.",
+  "outer_repeats": 3,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "folds": "Same patient assignments as previous verified run:3 repeats of5 outer folds;5 inner folds;one final full-development fit per model.",
+  "tuning": "Frozen candidate bank from run20; maximize pooled inner OOF Accuracy; outer outcomes never used to tune.",
+  "candidate_counts": {
+    "Logistic Regression": 80,
+    "SVM": 121,
+    "TabPFN": 5,
+    "XGBoost": 97,
+    "CatBoost": 97,
+    "KNN": 20
+  },
+  "expected_saved_models": 96,
+  "expected_inner_fits": 33600,
+  "metrics": [
+    "Accuracy",
+    "Precision_weighted",
+    "Recall_macro",
+    "F1_weighted"
+  ],
+  "report": "Mean ± population SD (ddof0) of three complete patient-weighted OOF repeat metrics; not confidence intervals.",
+  "external_data": "Not used; validation files not read.",
+  "seed": 20261026,
+  "input_hashes": {
+    "inputs/feature_dictionary.csv": "13ccc4f96e27a9c5ff618e3d17d30707e17b10bf51d0d4dc3c29a2d0657d3f48",
+    "inputs/features.csv": "6fb14f60941c088ede15a0f8b9bbe2d02771f6da9b78d0b3320a5acee165fc71",
+    "inputs/records.csv": "a750bda64ff50d9480a4620d9918b59aad35387f55b75114f682adcc36317230"
+  },
+  "code_hashes": {
+    "verify_results.py": "c48f04c6fc16e66c61c4cb0af82fdf71dc67cea68b343ec3e1a78bd13337f124",
+    "run_prolactin.py": "6ce3941dba8ed66542e319da9bb7a092902adc9d0c48b04692f0cf7cd62d51d2",
+    "prl_components.py": "4671eb53522a52cdaac37b2c58821a42ee0165763383dae9ee4596c259a22f9c",
+    "preprocessing.py": "1b19c4486ea03a1ee8b03db29fda0613e9ad4e6967822cd0406eab8a0a5d872b",
+    "publish_patient.py": "9c53204437d14488bf2d5d288cb6e153cf706c683769d0000a7733a818b2e5a6"
+  },
+  "candidate_hash": "5113255ce1a61edc81d3bb01294281365b7fdff1ff86759197cb1cecfc235c30",
+  "fold_hash": "70014f29f474e458c286b5f7ab1b044d3280eedaa619e9231cd4046fed22fa34",
+  "source_predictors": 5,
+  "imputation": "KNN",
+  "planned_new_inner_fits": 33600,
+  "source_version": "20261104",
+  "imputation_details": "Raw-unit k10 uniform KNN",
+  "new_fits": true,
+  "reused_models": 0
+}

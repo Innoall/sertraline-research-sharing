@@ -1,0 +1,15 @@
+{
+  "input_hashes": {
+    "inputs/features.csv": "fce2e9c1aae99672890cfbecd26135222d7f7b295d849f637eafb6abb195790c",
+    "inputs/records.csv": "2877a832f323af315669e0926941085faf91f8aed54b53bca47a6adf19317b8b"
+  },
+  "code_hashes": {
+    "components.py": "6b1a373853a898761581db47cca78da2faf7335d2680f7b7deb0ddd2a370e0d2",
+    "definitions.py": "47df83bb370e644ec845b5a267fc07f1a3f295a40dc4d1006d579e259ea8d841",
+    "mice_support.py": "7af613f94920d4855b88616f0406c46b9cdef01d8c662f0396228d5a4d8f7e0e",
+    "topk_components.py": "76041e0ce8a55861739a58c47b773ebfd1765e89cb5b004207d7c399d0e5b06f",
+    "train_topk.py": "812e5a2ddd9b3f7ff0ca8f43f6a55f662d4f2adaf6e5b0b55bddbdf3fae79d1b"
+  },
+  "candidate_hash": "8263683db510a31ae1b3d3ec3f26b4cae064c51c53db144c810f5270c10a3fb5",
+  "fold_hash": "755001f20e0019a0ed475086966b75655ba6757ea353bcd7d44d7bf944ddbf5b"
+}

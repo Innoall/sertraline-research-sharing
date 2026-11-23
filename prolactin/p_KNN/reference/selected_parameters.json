@@ -1,0 +1,614 @@
+{
+  "fixed5_patient_final_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 3,
+    "iterations": 50,
+    "depth": 8,
+    "border_count": 32
+  },
+  "fixed5_patient_final_KNN": {
+    "n_neighbors": 9,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_final_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 1,
+    "penalty": "l2"
+  },
+  "fixed5_patient_final_SVM": {
+    "C": 10,
+    "kernel": "rbf",
+    "gamma": "scale"
+  },
+  "fixed5_patient_final_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_final_XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.0,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r1_f1_CatBoost": {
+    "min_data_in_leaf": 10,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 64
+  },
+  "fixed5_patient_r1_f1_KNN": {
+    "n_neighbors": 9,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r1_f1_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r1_f1_SVM": {
+    "C": 100,
+    "kernel": "poly",
+    "gamma": 0.1,
+    "coef0": 0.0,
+    "degree": 3
+  },
+  "fixed5_patient_r1_f1_TabPFN": {
+    "N_ensemble_configurations": 8,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r1_f1_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r1_f2_CatBoost": {
+    "min_data_in_leaf": 1,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 32
+  },
+  "fixed5_patient_r1_f2_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r1_f2_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r1_f2_SVM": {
+    "C": 100,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.0,
+    "degree": 5
+  },
+  "fixed5_patient_r1_f2_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r1_f2_XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.0,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r1_f3_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 8,
+    "border_count": 64
+  },
+  "fixed5_patient_r1_f3_KNN": {
+    "n_neighbors": 5,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r1_f3_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r1_f3_SVM": {
+    "C": 10,
+    "kernel": "rbf",
+    "gamma": "scale"
+  },
+  "fixed5_patient_r1_f3_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r1_f3_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "gamma": 0.3,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r1_f4_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 100,
+    "depth": 4,
+    "border_count": 64
+  },
+  "fixed5_patient_r1_f4_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r1_f4_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 0.1,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r1_f4_SVM": {
+    "C": 10,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.5,
+    "degree": 4
+  },
+  "fixed5_patient_r1_f4_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r1_f4_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.5,
+    "reg_alpha": 0.1,
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.01,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r1_f5_CatBoost": {
+    "min_data_in_leaf": 10,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 128
+  },
+  "fixed5_patient_r1_f5_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r1_f5_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 1,
+    "penalty": "l1"
+  },
+  "fixed5_patient_r1_f5_SVM": {
+    "C": 100,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.0,
+    "degree": 3
+  },
+  "fixed5_patient_r1_f5_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r1_f5_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.3,
+    "colsample_bytree": 1.0
+  },
+  "fixed5_patient_r2_f1_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.3,
+    "l2_leaf_reg": 5,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 128
+  },
+  "fixed5_patient_r2_f1_KNN": {
+    "n_neighbors": 9,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r2_f1_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l1"
+  },
+  "fixed5_patient_r2_f1_SVM": {
+    "C": 1,
+    "kernel": "rbf",
+    "gamma": "scale"
+  },
+  "fixed5_patient_r2_f1_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r2_f1_XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "gamma": 0.3,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r2_f2_CatBoost": {
+    "min_data_in_leaf": 1,
+    "learning_rate": 0.01,
+    "l2_leaf_reg": 1,
+    "iterations": 200,
+    "depth": 4,
+    "border_count": 64
+  },
+  "fixed5_patient_r2_f2_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r2_f2_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 1,
+    "penalty": "l1"
+  },
+  "fixed5_patient_r2_f2_SVM": {
+    "C": 1,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.5,
+    "degree": 2
+  },
+  "fixed5_patient_r2_f2_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r2_f2_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.5,
+    "reg_alpha": 0.1,
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.01,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r2_f3_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.3,
+    "l2_leaf_reg": 3,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 64
+  },
+  "fixed5_patient_r2_f3_KNN": {
+    "n_neighbors": 9,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r2_f3_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r2_f3_SVM": {
+    "C": 100,
+    "kernel": "poly",
+    "gamma": "scale",
+    "coef0": 0.0,
+    "degree": 2
+  },
+  "fixed5_patient_r2_f3_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r2_f3_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.5,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 7,
+    "learning_rate": 0.1,
+    "gamma": 0.3,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r2_f4_CatBoost": {
+    "min_data_in_leaf": 1,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 32
+  },
+  "fixed5_patient_r2_f4_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r2_f4_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 1,
+    "penalty": "l1"
+  },
+  "fixed5_patient_r2_f4_SVM": {
+    "C": 100,
+    "kernel": "rbf",
+    "gamma": 0.01
+  },
+  "fixed5_patient_r2_f4_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r2_f4_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.5,
+    "reg_alpha": 0.1,
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.01,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r2_f5_CatBoost": {
+    "min_data_in_leaf": 10,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 128
+  },
+  "fixed5_patient_r2_f5_KNN": {
+    "n_neighbors": 7,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r2_f5_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 1,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r2_f5_SVM": {
+    "C": 10,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.1,
+    "degree": 4
+  },
+  "fixed5_patient_r2_f5_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r2_f5_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r3_f1_CatBoost": {
+    "min_data_in_leaf": 10,
+    "learning_rate": 0.3,
+    "l2_leaf_reg": 7,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 128
+  },
+  "fixed5_patient_r3_f1_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r3_f1_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r3_f1_SVM": {
+    "C": 1,
+    "kernel": "poly",
+    "gamma": "scale",
+    "coef0": 0.5,
+    "degree": 2
+  },
+  "fixed5_patient_r3_f1_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r3_f1_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r3_f2_CatBoost": {
+    "min_data_in_leaf": 1,
+    "learning_rate": 0.3,
+    "l2_leaf_reg": 7,
+    "iterations": 100,
+    "depth": 4,
+    "border_count": 32
+  },
+  "fixed5_patient_r3_f2_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1
+  },
+  "fixed5_patient_r3_f2_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r3_f2_SVM": {
+    "C": 100,
+    "kernel": "poly",
+    "gamma": "auto",
+    "coef0": 0.0,
+    "degree": 3
+  },
+  "fixed5_patient_r3_f2_TabPFN": {
+    "N_ensemble_configurations": 4,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r3_f2_XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 2.0,
+    "reg_alpha": 1.0,
+    "n_estimators": 50,
+    "max_depth": 7,
+    "learning_rate": 0.3,
+    "gamma": 0.0,
+    "colsample_bytree": 0.6
+  },
+  "fixed5_patient_r3_f3_CatBoost": {
+    "min_data_in_leaf": 5,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 7,
+    "iterations": 100,
+    "depth": 8,
+    "border_count": 32
+  },
+  "fixed5_patient_r3_f3_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r3_f3_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r3_f3_SVM": {
+    "C": 100,
+    "kernel": "rbf",
+    "gamma": "auto"
+  },
+  "fixed5_patient_r3_f3_TabPFN": {
+    "N_ensemble_configurations": 32,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r3_f3_XGBoost": {
+    "subsample": 1.0,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.3,
+    "colsample_bytree": 1.0
+  },
+  "fixed5_patient_r3_f4_CatBoost": {
+    "min_data_in_leaf": 1,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 32
+  },
+  "fixed5_patient_r3_f4_KNN": {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r3_f4_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r3_f4_SVM": {
+    "C": 10,
+    "kernel": "poly",
+    "gamma": 0.1,
+    "coef0": 0.1,
+    "degree": 2
+  },
+  "fixed5_patient_r3_f4_TabPFN": {
+    "N_ensemble_configurations": 32,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r3_f4_XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "gamma": 0.0,
+    "colsample_bytree": 0.8
+  },
+  "fixed5_patient_r3_f5_CatBoost": {
+    "min_data_in_leaf": 10,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 1,
+    "iterations": 50,
+    "depth": 4,
+    "border_count": 128
+  },
+  "fixed5_patient_r3_f5_KNN": {
+    "n_neighbors": 9,
+    "weights": "uniform",
+    "p": 2
+  },
+  "fixed5_patient_r3_f5_Logistic_Regression": {
+    "solver": "liblinear",
+    "C": 10,
+    "penalty": "l2"
+  },
+  "fixed5_patient_r3_f5_SVM": {
+    "C": 10,
+    "kernel": "rbf",
+    "gamma": "scale"
+  },
+  "fixed5_patient_r3_f5_TabPFN": {
+    "N_ensemble_configurations": 16,
+    "batch_size_inference": 16
+  },
+  "fixed5_patient_r3_f5_XGBoost": {
+    "subsample": 0.8,
+    "reg_lambda": 1.5,
+    "reg_alpha": 1.0,
+    "n_estimators": 100,
+    "max_depth": 7,
+    "learning_rate": 0.3,
+    "gamma": 0.3,
+    "colsample_bytree": 0.6
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "input_hashes": {
+    "inputs/features.csv": "fce2e9c1aae99672890cfbecd26135222d7f7b295d849f637eafb6abb195790c",
+    "inputs/records.csv": "2877a832f323af315669e0926941085faf91f8aed54b53bca47a6adf19317b8b"
+  },
+  "code_hashes": {
+    "components.py": "6b1a373853a898761581db47cca78da2faf7335d2680f7b7deb0ddd2a370e0d2",
+    "definitions.py": "47df83bb370e644ec845b5a267fc07f1a3f295a40dc4d1006d579e259ea8d841",
+    "mice_support.py": "7af613f94920d4855b88616f0406c46b9cdef01d8c662f0396228d5a4d8f7e0e",
+    "train_compare.py": "64d551d5e1ee5ddc6b5e396d8ff4f04c5f3e7736defa462acc1ab84d9b94e12c",
+    "verify_publish.py": "7384244930a5abe4b23d9358f4cf6b9058154632d314ec4508e53f4fe5ba2305"
+  },
+  "candidate_hash": "a6f4f572098407d3b1a0601518e27011277e39a3a8bfeb3741da823457233776",
+  "fold_hash": "6a94f411c09d23dc7db67b3319eab37cbe47daf505325f25ab25d62110ccaf10",
+  "planned_new_inner_fits": 80160
+}

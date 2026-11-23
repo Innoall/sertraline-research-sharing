@@ -1,0 +1,2148 @@
+[
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.3188374485014784,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2481782488840331,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.02171911402017426
+    },
+    "inner_log_MSE": 0.24150316301718605,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "KNN",
+    "transform": "power",
+    "parameters": {
+      "n_neighbors": 20,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3720680514380063,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.2411004595277228,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 600,
+      "min_child_weight": 1.0,
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2676389026988239,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.27082041661829165,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 20,
+      "min_samples_leaf": 4,
+      "max_features": 0.8,
+      "max_depth": 12,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.2866341738114384,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2663761490715061,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f1",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 250,
+      "max_bins": 255,
+      "learning_rate": 0.05,
+      "l2_regularization": 0.1
+    },
+    "inner_log_MSE": 0.266211716085377,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "LinearRegression",
+    "transform": "power",
+    "parameters": {},
+    "inner_log_MSE": 0.3042074892772002,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2627244928601331,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.24981860491696425,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 20,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3903346914999273,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.0003,
+      "epsilon": 0.01,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.2643818735999484,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 600,
+      "min_child_weight": 1.0,
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2873773612761526,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 10.0,
+      "reg_alpha": 5.0,
+      "num_leaves": 3,
+      "n_estimators": 600,
+      "min_child_samples": 5,
+      "max_depth": 5,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.29049715437137325,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.3051337836078148,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 100,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 1,
+      "learning_rate": 0.1
+    },
+    "inner_log_MSE": 0.2890414971263208,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f2",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.3059706594593467,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.31531128750201687,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2654351109888346,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.02171911402017426
+    },
+    "inner_log_MSE": 0.25760154328205354,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 20,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.4001352162317734,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.27155306987591205,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.85,
+      "reg_lambda": 20.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 1000,
+      "min_child_weight": 1.0,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.29238005427903,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.29706153358186504,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 800,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": 1.0,
+      "max_depth": 8,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.3035976518831831,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.85,
+      "n_estimators": 600,
+      "min_samples_split": 20,
+      "min_samples_leaf": 20,
+      "max_features": 0.5,
+      "max_depth": 4,
+      "learning_rate": 0.01
+    },
+    "inner_log_MSE": 0.30301958804560297,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f3",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 7,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 50.0
+    },
+    "inner_log_MSE": 0.296200500529509,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "LinearRegression",
+    "transform": "power",
+    "parameters": {},
+    "inner_log_MSE": 0.36564429229335854,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.2796340788858889,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.27809137306842185,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "KNN",
+    "transform": "power",
+    "parameters": {
+      "n_neighbors": 13,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.41949429094033014,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.2839354235955866,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 1000,
+      "min_child_weight": 10.0,
+      "max_depth": 1,
+      "learning_rate": 0.01,
+      "gamma": 0.1,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.309187076957293,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.30755242169284036,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.3131335716530733,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.3164556100522774,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f4",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.321742826477485,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.27934780048611574,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "Ridge",
+    "transform": "skew",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.23533099165802507,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "Lasso",
+    "transform": "skew",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.2291892443329615,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "KNN",
+    "transform": "standard",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3410748481617348,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "SVR",
+    "transform": "skew",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.23554826546271232,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 1000,
+      "min_child_weight": 10.0,
+      "max_depth": 1,
+      "learning_rate": 0.01,
+      "gamma": 0.1,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.26551490630036645,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 10.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 3,
+      "n_estimators": 300,
+      "min_child_samples": 10,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.2594075372613768,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 800,
+      "min_samples_split": 20,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.2789813640521831,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2607466449033724,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r1_f5",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 500,
+      "max_bins": 255,
+      "learning_rate": 0.03,
+      "l2_regularization": 0.1
+    },
+    "inner_log_MSE": 0.26650654433452287,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "LinearRegression",
+    "transform": "power",
+    "parameters": {},
+    "inner_log_MSE": 0.3395049297781366,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.2685198222400486,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.2588870261211161,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 45,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.366963682493737,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.0003,
+      "epsilon": 0.01,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.271983877886055,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 600,
+      "min_child_weight": 1.0,
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2953642210406581,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 3,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2982160246255672,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 800,
+      "min_samples_split": 10,
+      "min_samples_leaf": 8,
+      "max_features": 1.0,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.32519110766424797,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.30401873359908926,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f1",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 7,
+      "max_iter": 250,
+      "learning_rate": 0.03,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.3148971559551247,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "LinearRegression",
+    "transform": "quantile",
+    "parameters": {},
+    "inner_log_MSE": 0.3542672823053233,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.27769594299400635,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.008858667904100831
+    },
+    "inner_log_MSE": 0.27112376666099225,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 30,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.40367966366137814,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "C": 0.01,
+      "epsilon": 0.2,
+      "kernel": "linear"
+    },
+    "inner_log_MSE": 0.27241860828541914,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 600,
+      "min_child_weight": 1.0,
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2999240012358477,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 1.0,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 100,
+      "min_child_samples": 20,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.29843189665731773,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 20,
+      "min_samples_leaf": 4,
+      "max_features": 0.8,
+      "max_depth": 12,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.31261097963671886,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 100,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 1,
+      "learning_rate": 0.1
+    },
+    "inner_log_MSE": 0.30390725259311435,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f2",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.30406599070669144,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "LinearRegression",
+    "transform": "quantile",
+    "parameters": {},
+    "inner_log_MSE": 0.29921608576002084,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2347743131055427,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.008858667904100831
+    },
+    "inner_log_MSE": 0.22354266817530608,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.38662765072616356,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.0003,
+      "epsilon": 0.01,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.24557713358396704,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.8,
+      "reg_lambda": 10.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 300,
+      "min_child_weight": 15.0,
+      "max_depth": 1,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+    },
+    "inner_log_MSE": 0.27136955475958485,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.2730381630977068,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 600,
+      "min_samples_split": 2,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 10,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.30419886479813296,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2738889746132575,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f3",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.2805110518392043,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.33116399658823303,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.26531179975032154,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.008858667904100831
+    },
+    "inner_log_MSE": 0.25928419513707296,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.4061639909286575,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "SVR",
+    "transform": "skew",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.0003,
+      "epsilon": 0.01,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.26759161902061557,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 100.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 1000,
+      "min_child_weight": 3.0,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "gamma": 0.1,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.296017004362784,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 10.0,
+      "reg_alpha": 5.0,
+      "num_leaves": 31,
+      "n_estimators": 300,
+      "min_child_samples": 5,
+      "max_depth": 5,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.3020568377072429,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.32473834971061133,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.3078121062059301,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f4",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 10,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.3058973881115968,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.2843840893861999,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2443157750930882,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.23588046651108613,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "uniform",
+      "p": 2
+    },
+    "inner_log_MSE": 0.36224088924209236,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.001,
+      "epsilon": 0.2,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.23329385856436496,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 1.0,
+      "reg_lambda": 20.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 1000,
+      "min_child_weight": 5.0,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "gamma": 0.1,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.24484036471607037,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.2554149520106718,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.26583495101109217,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 100,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 1,
+      "learning_rate": 0.1
+    },
+    "inner_log_MSE": 0.24843800047982748,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r2_f5",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 10,
+      "max_leaf_nodes": 3,
+      "max_iter": 250,
+      "learning_rate": 0.03,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.25251774612800454,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.3273723356146253,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.2547931890425183,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.24652421252047355,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "KNN",
+    "transform": "quantile",
+    "parameters": {
+      "n_neighbors": 45,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.38723127765981274,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "C": 0.01,
+      "epsilon": 0.2,
+      "kernel": "linear"
+    },
+    "inner_log_MSE": 0.2539070719505102,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.6,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 1600,
+      "min_child_weight": 3,
+      "max_depth": 8,
+      "max_delta_step": 0,
+      "learning_rate": 0.03,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2768384394132858,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.2783232528141241,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.28942388848583317,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2741155178620867,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f1",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 10,
+      "max_leaf_nodes": 3,
+      "max_iter": 250,
+      "learning_rate": 0.03,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.29233233384497814,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "LinearRegression",
+    "transform": "skew",
+    "parameters": {},
+    "inner_log_MSE": 0.2998010770228509,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.24565098163244484,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.008858667904100831
+    },
+    "inner_log_MSE": 0.2448702668810172,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "KNN",
+    "transform": "standard",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "uniform",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3791958288102199,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.24240833341343265,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.6,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 1600,
+      "min_child_weight": 3,
+      "max_depth": 8,
+      "max_delta_step": 0,
+      "learning_rate": 0.03,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.27610317749319263,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.27987080675415527,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 600,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": 0.8,
+      "max_depth": 10,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.2862375732731244,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2791177150470831,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f2",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 7,
+      "max_iter": 250,
+      "max_bins": 128,
+      "learning_rate": 0.03,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.2801924974823791,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "LinearRegression",
+    "transform": "power",
+    "parameters": {},
+    "inner_log_MSE": 0.3339928830284384,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.2645813332404434,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.25833740312102527,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 13,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.38187494610180533,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "C": 0.01,
+      "epsilon": 0.05,
+      "kernel": "linear"
+    },
+    "inner_log_MSE": 0.2619777261719799,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.85,
+      "reg_lambda": 100.0,
+      "reg_alpha": 0.0,
+      "n_estimators": 300,
+      "min_child_weight": 20.0,
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "gamma": 0.1,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.2959074732927283,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.9,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 50,
+      "n_estimators": 200,
+      "min_child_samples": 30,
+      "max_depth": -1,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.2989454491388125,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 600,
+      "min_samples_split": 2,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 10,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.31257128683059243,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.2945529659665531,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f3",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_depth": null,
+      "max_bins": 255,
+      "learning_rate": 0.05,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.30933732896791777,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "LinearRegression",
+    "transform": "quantile",
+    "parameters": {},
+    "inner_log_MSE": 0.360101272303519,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.3001643801003989,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.02171911402017426
+    },
+    "inner_log_MSE": 0.28244264531595986,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 20,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.442462293156886,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.001,
+      "epsilon": 0.2,
+      "C": 30.0
+    },
+    "inner_log_MSE": 0.30398011405831393,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 1.0,
+      "n_estimators": 600,
+      "min_child_weight": 1.0,
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.31314213496287646,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.9,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.1,
+      "num_leaves": 31,
+      "n_estimators": 200,
+      "min_child_samples": 30,
+      "max_depth": 10,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.3192163756316169,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 800,
+      "min_samples_split": 20,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.3395723732018941,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 900,
+      "min_samples_split": 2,
+      "min_samples_leaf": 10,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.3096785664590418,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f4",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 15,
+      "max_iter": 500,
+      "max_bins": 255,
+      "learning_rate": 0.01,
+      "l2_regularization": 0.0
+    },
+    "inner_log_MSE": 0.3274064378208942,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "LinearRegression",
+    "transform": "power",
+    "parameters": {},
+    "inner_log_MSE": 0.28265716356349746,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 21.54434690031882
+    },
+    "inner_log_MSE": 0.23302634588762713,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.013870919878509287
+    },
+    "inner_log_MSE": 0.22293891845346447,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 7,
+      "weights": "uniform",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3637519749246484,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "C": 0.01,
+      "epsilon": 0.2,
+      "kernel": "linear"
+    },
+    "inner_log_MSE": 0.23720114940391926,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 5.0,
+      "n_estimators": 600,
+      "min_child_weight": 10.0,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "gamma": 0.0,
+      "colsample_bytree": 1.0
+    },
+    "inner_log_MSE": 0.2593270537937285,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 0.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 20,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.85
+    },
+    "inner_log_MSE": 0.2582080462163744,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.27921792293083,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.85,
+      "n_estimators": 600,
+      "min_samples_split": 20,
+      "min_samples_leaf": 20,
+      "max_features": 0.5,
+      "max_depth": 4,
+      "learning_rate": 0.01
+    },
+    "inner_log_MSE": 0.26297879258713874,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "D_patient_patient_full_r3_f5",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 250,
+      "max_bins": 255,
+      "learning_rate": 0.05,
+      "l2_regularization": 0.1
+    },
+    "inner_log_MSE": 0.26649732288860284,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "LinearRegression",
+    "transform": "quantile",
+    "parameters": {},
+    "inner_log_MSE": 0.2866342873302475,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "Ridge",
+    "transform": "power",
+    "parameters": {
+      "alpha": 46.41588833612773
+    },
+    "inner_log_MSE": 0.25212465251912103,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "Lasso",
+    "transform": "power",
+    "parameters": {
+      "alpha": 0.01
+    },
+    "inner_log_MSE": 0.24773251817190117,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "KNN",
+    "transform": "skew",
+    "parameters": {
+      "n_neighbors": 10,
+      "weights": "distance",
+      "p": 2
+    },
+    "inner_log_MSE": 0.3850911787205783,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "SVR",
+    "transform": "power",
+    "parameters": {
+      "kernel": "rbf",
+      "gamma": 0.003,
+      "epsilon": 0.3,
+      "C": 10.0
+    },
+    "inner_log_MSE": 0.2533853899895048,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "XGBoost",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.85,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.1,
+      "n_estimators": 1000,
+      "min_child_weight": 10.0,
+      "max_depth": 1,
+      "learning_rate": 0.03,
+      "gamma": 0.0,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.2735531075033934,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "LightGBM",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "reg_lambda": 10.0,
+      "reg_alpha": 0.0,
+      "num_leaves": 3,
+      "n_estimators": 300,
+      "min_child_samples": 10,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.7
+    },
+    "inner_log_MSE": 0.2770187639234073,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "RandomForest",
+    "transform": "tree",
+    "parameters": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": 0.8,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "inner_log_MSE": 0.2934267641925802,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "GradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "max_features": null,
+      "max_depth": 1,
+      "learning_rate": 0.03
+    },
+    "inner_log_MSE": 0.27770611189085376,
+    "training_target_changes": 0
+  },
+  {
+    "plan": "final_D_patient_patient_full",
+    "model": "HistGradientBoosting",
+    "transform": "tree",
+    "parameters": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 3,
+      "max_iter": 100,
+      "learning_rate": 0.08,
+      "l2_regularization": 10.0
+    },
+    "inner_log_MSE": 0.2840963633810179,
+    "training_target_changes": 0
+  }
+]
